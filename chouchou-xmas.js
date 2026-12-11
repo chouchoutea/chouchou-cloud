@@ -20,7 +20,7 @@
       // kind 'holly' = small holly sprig pinned on the beret (x / y = sprig top-left, w = sprig width) -
       // forgiving fallback if a picture's beret has a different shape. false = nothing on that mascot.
       hats: {
-        hero:   { kind: 'beret', x: 0.010, y: 0.203, w: 0.792 },  // special-edition.png - measured on mascot-03, re-check live
+        hero:   false,  // special-edition.png is a drinks photo, not the bunny - no accent there
         loc:    { kind: 'beret', x: 0.073, y: 0.215, w: 0.726 },  // mascot-07
         footer: { kind: 'beret', x: 0.010, y: 0.203, w: 0.792 }   // mascot-03
       },
