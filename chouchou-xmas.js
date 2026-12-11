@@ -21,8 +21,8 @@
       // forgiving fallback if a picture's beret has a different shape. false = nothing on that mascot.
       hats: {
         hero:   false,  // special-edition.png is a drinks photo, not the bunny - no accent there
-        loc:    { kind: 'beret', x: 0.073, y: 0.215, w: 0.726 },  // mascot-07
-        footer: { kind: 'beret', x: 0.010, y: 0.203, w: 0.792 }   // mascot-03
+        loc:    { kind: 'beret', x: 0.266, y: 0.238, w: 0.326 },  // mascot-07 (full 2087px canvas)
+        footer: { kind: 'beret', x: 0.267, y: 0.234, w: 0.356 }   // mascot-03 (full 2087px canvas)
       },
       garland: true
     };
