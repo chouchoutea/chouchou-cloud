@@ -130,3 +130,30 @@ function checkCurrentRoute() {
   });
 
 })();
+
+
+;/* ChouChou Xmas loader - seasonal. Safe to delete after the holidays. */
+(function () {
+  if (window.__cxLoader) return;
+  window.__cxLoader = 1;
+  var q = '';
+  try { q = window.top.location.search; } catch (e) { q = window.location.search; }
+  var m = /[?&]xmas=([01]|debug)(?:&|$)/.exec(q);
+  var force = null;
+  try {
+    if (m) window.sessionStorage.setItem('cxXmas', m[1]);
+    force = window.sessionStorage.getItem('cxXmas');
+  } catch (e) { force = m ? m[1] : null; }
+  if (force === '0') return;
+  var d = new Date(), mo = d.getMonth(), day = d.getDate();
+  var nearSeason = (mo === 10 && day >= 30) || (mo === 11 && day <= 30);
+  if (!force && !nearSeason && !/[?&]cxnow=/.test(q)) return;
+  function go() {
+    if (!document.querySelector('.hero__inner, .visit-card, .footer__cta')) return;
+    var s = document.createElement('script');
+    s.src = (window.CX_BASE || 'https://chouchoutea.github.io/chouchou-cloud/') + 'chouchou-xmas.js?v=2026.12.2';
+    document.head.appendChild(s);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
+  else go();
+})();
